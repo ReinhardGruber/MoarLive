@@ -4,7 +4,7 @@
 
 ## Wofür
 - Vereine und Hallen im Eisstockschießen / Stocksport, die Wertung, Anzeige und Eingabe digital machen wollen
-- Training (z. B. 3 × 6 Kehren), Spiel und Cup sowie Turniere ("Jeder gegen Jeden") mit automatischer Tabelle
+- Training (z. B. 3 × 6 Kehren), Spiel und Cup sowie Turniere mit automatischer Tabelle; Turnierabläufe als Vorlage (Jeder gegen jeden, Platzierungsspiele, Gruppen + Halbfinale + Finale, K.-o., Auf/Ab) oder frei gestaltet im grafischen Designer
 - Bahnanzeige je Bahn und Hallenanzeige mit allen Bahnen; Design (Farben, Logo, Werbung) je Verein anpassbar
 
 ## Was man braucht

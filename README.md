@@ -31,7 +31,7 @@ Beim Eisstockschießen wird nach jeder Kehre gezählt. Mit MoarLive muss niemand
 
 - 📺 Spielstand, Kehren und Ergebnis groß auf jedem Fernseher
 - 🎛️ Eingabe per Drehknopf, TV-Fernbedienung, Handy oder PC
-- 🏆 Turniere mit Spielplan, Live-Tabelle und fertigen Drucken
+- 🏆 Turniere mit Spielplan, Live-Tabelle und fertigen Drucken, Ablauf als Vorlage oder frei gestaltet
 - 💶 Werbung und Sponsorenlogos zwischen den Spielen
 - 🏟️ Mehrere Vereine auf einem System, jeder mit eigenem Bereich und eigenem Design
 
@@ -42,6 +42,7 @@ Beim Eisstockschießen wird nach jeder Kehre gezählt. Mit MoarLive muss niemand
 | **Jeder Fernseher wird zur Anzeigetafel** | Fire TV Stick am Fernseher oder Fernseher mit Fire TV genügt. Die Anzeige startet beim Einschalten von selbst. |
 | **Eingabe in Sekunden** | Drehen, drücken, fertig. Fehler lassen sich zurücknehmen. |
 | **Turniere ohne Rechenbüro-Stress** | Spielplan, Bahnverteilung, Tabelle nach IER und Drucke kommen automatisch. |
+| **Turnierplan nach Maß** | Fertige Abläufe oder frei gestaltet im grafischen Designer: Gruppen, Halbfinale, Finale, Platz 3, Auf- und Abstieg. |
 | **Mehrere Vereine, ein System** | Eigene Bahnen, Geräte, Benutzer und Vereinsfarben je Verein. |
 | **Werbung für Sponsoren** | Logos und Werbebilder auf freien Bahnen und im Sponsorenband. |
 | **TV-Design individuell anpassbar** | Farben, Schriften, Logo und Hintergrund im Vereinsstil, mit Live-Vorschau. |
@@ -90,12 +91,16 @@ Die Anzeigen sehen aus wie Ihr Verein: eigene Farben, Schriften, Vereinslogo und
 
 ![Hallenturnier mit Live-Tabelle](docs/bilder/hallenturnier.jpg)
 
-- Spielplan „Jeder gegen Jeden“ wird automatisch erstellt
+- Turnierablauf als fertige Vorlage: Jeder gegen jeden, mit Platzierungsspielen, Gruppen + Halbfinale + Finale, K.-o. mit Spiel um Platz 3, Auf/Ab-Bahnenspiel
+- Oder frei gestalten im grafischen Designer: Gruppen, Halbfinale, Finale, Spiel um Platz 3, Platzierungsspiele, Auf- und Abstieg einfach verbinden
+- Spielplan wird automatisch erstellt
 - Gleichmäßige Verteilung auf die Bahnen, ausgeglichenes Anspiel
 - Live-Tabelle in der Halle: wer spielt jetzt, wer als Nächstes, wer hat Pause
 - Wertung nach IER: Punkte, Stockpunkte-Differenz, direkter Vergleich
 - Drucke: Ergebnisliste, Wertungs- und Laufkarten, Mannschaftsblatt, Zahlungsbestätigung
 - Folgeturnier mit Aufsteigern, Turnier kopieren
+
+![Grafischer Turnier-Designer: Gruppe A und B, Halbfinale, Finale und Spiel um Platz 3](docs/bilder/turnier-designer.jpg)
 
 Dazu die Spielarten **Training**, **Spiel** und **Cup**.
 
