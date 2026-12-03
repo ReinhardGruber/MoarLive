@@ -42,7 +42,7 @@ Beim Eisstockschießen wird nach jeder Kehre gezählt. Mit MoarLive muss niemand
 | **Jeder Fernseher wird zur Anzeigetafel** | Fire TV Stick am Fernseher oder Fernseher mit Fire TV genügt. Die Anzeige startet beim Einschalten von selbst. |
 | **Eingabe in Sekunden** | Drehen, drücken, fertig. Fehler lassen sich zurücknehmen. |
 | **Turniere ohne Rechenbüro-Stress** | Spielplan, Bahnverteilung, Tabelle nach IER und Drucke kommen automatisch. |
-| **Turnierplan nach Maß** | Fertige Abläufe oder frei gestaltet im grafischen Designer: Gruppen, Halbfinale, Finale, Platz 3, Auf- und Abstieg. |
+| **Turnierplan nach Maß** | Fertige Abläufe oder frei aus Bausteinen gebaut: Jeder gegen jeden, Kreuzspiel, K.-o., Auf/Ab, Platzierungsspiele und mehr, beliebig kombinierbar. Live-Turnierbaum in der Halle. |
 | **Mehrere Vereine, ein System** | Eigene Bahnen, Geräte, Benutzer und Vereinsfarben je Verein. |
 | **Werbung für Sponsoren** | Logos und Werbebilder auf freien Bahnen und im Sponsorenband. |
 | **TV-Design individuell anpassbar** | Farben, Schriften, Logo und Hintergrund im Vereinsstil, mit Live-Vorschau. |
@@ -91,16 +91,25 @@ Die Anzeigen sehen aus wie Ihr Verein: eigene Farben, Schriften, Vereinslogo und
 
 ![Hallenturnier mit Live-Tabelle](docs/bilder/hallenturnier.jpg)
 
-- Turnierablauf als fertige Vorlage: Jeder gegen jeden, mit Platzierungsspielen, Gruppen + Halbfinale + Finale, K.-o. mit Spiel um Platz 3, Auf/Ab-Bahnenspiel
-- Oder frei gestalten im grafischen Designer: Gruppen, Halbfinale, Finale, Spiel um Platz 3, Platzierungsspiele, Auf- und Abstieg einfach verbinden
+- Turnierablauf als fertige Vorlage oder frei gestaltet im grafischen Designer (Baukasten-Prinzip)
+- Bausteine: Jeder gegen jeden (auch mit Rückrunde), Kreuzspiel, K.-o., Auf/Ab-Bahnenspiel, Platzierungsspiele, Spiel um Platz 3
+- Sonder-Bausteine: Rangplan (Spiele nach Rang, danach neu gereiht), Vereinsvergleich mit Vereinswertung, Gesamtwertung über mehrere Runden
+- Alle Bausteine beliebig kombinierbar und mit Linien verbunden, weitere Bausteine folgen
+- Live-Turnierbaum auf der Übersichtsanzeige: Gruppen, Halbfinale, Finale und Spiel um Platz 3 mit laufenden Ergebnissen
 - Spielplan wird automatisch erstellt
 - Gleichmäßige Verteilung auf die Bahnen, ausgeglichenes Anspiel
 - Live-Tabelle in der Halle: wer spielt jetzt, wer als Nächstes, wer hat Pause
 - Wertung nach IER: Punkte, Stockpunkte-Differenz, direkter Vergleich
-- Drucke: Ergebnisliste, Wertungs- und Laufkarten, Mannschaftsblatt, Zahlungsbestätigung
+- Drucke: Startliste, Ergebnisliste, Bahnblöcke, Mannschaftskarten, Mannschaftsblatt, Zahlungsbestätigung
 - Folgeturnier mit Aufsteigern, Turnier kopieren
 
 ![Grafischer Turnier-Designer: Gruppe A und B, Halbfinale, Finale und Spiel um Platz 3](docs/bilder/turnier-designer.jpg)
+
+![Live-Turnierbaum auf der Übersichtsanzeige: Gruppen, Halbfinale, Finale und Spiel um Platz 3](docs/bilder/turnierbaum-live.jpg)
+
+| Die Paarungen als Bausteine | Beliebig kombinierbar |
+|---|---|
+| ![Paarungen: Jeder gegen jeden, Kreuzspiel, K.-o., Auf/Ab-Bahnenspiel, Platzierungsspiele, Spiel um Platz 3](docs/bilder/turnier-paarungen.jpg) | ![Sonder-Bausteine Rangplan, Vereinsvergleich, Gesamtwertung und Beispiele für Kombinationen](docs/bilder/turnier-bausteine.jpg) |
 
 Dazu die Spielarten **Training**, **Spiel** und **Cup**.
 
