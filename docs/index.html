@@ -154,6 +154,15 @@ nav.links a:hover{color:var(--text)}
 .kopf .kurz{font-size:20px;color:#c9d5df;margin:18px auto 18px;max-width:760px}
 .fakten{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .fakten span{font-size:15px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+/* NIKOLAUS-AKTION START (bis 12.12.2026) */
+.nikolaus{max-width:1120px;margin:30px auto 0;padding:0 20px}
+.nikolaus .box{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:36px;align-items:center;background:linear-gradient(135deg,rgba(220,38,38,.16),rgba(45,212,191,.10));border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.nikolaus video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.nikolaus h2{margin:0 0 12px;color:var(--yellow)}
+.nikolaus p{font-size:19px;color:#c9d5df}
+.nikolaus .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:760px){.nikolaus .box{grid-template-columns:1fr;text-align:center;padding:18px}.nikolaus video{max-width:250px;margin:0 auto}.nikolaus .cta{justify-content:center}}
+/* NIKOLAUS-AKTION ENDE */
 .foto-halle{max-width:1120px;margin:30px auto 0;padding:0 20px}
 .foto-halle figure{border-radius:var(--radius);box-shadow:0 20px 60px rgba(0,0,0,.45)}
 .foto-halle figcaption{text-align:center}
@@ -298,6 +307,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <span>☁️ Online oder 🏠 lokal</span>
   </div>
 </div>
+<!-- NIKOLAUS-AKTION START (bis 12.12.2026) -->
+<div class="nikolaus" id="nikolaus">
+  <div class="box">
+    <video src="bilder/nikolaus-drehknopf.mp4" poster="bilder/nikolaus-drehknopf.jpg" autoplay muted loop playsinline controls preload="metadata" width="720" height="1280" aria-label="Video: Punkte eingeben mit dem MoarLive-Drehknopf"></video>
+    <div>
+      <h2>🎅 Nikolaus-Aktion: Drehknopf kostenlos testen</h2>
+      <p>Punkte eingeben? Ein Knopf genügt: drehen, drücken, und die Punkte stehen sofort auf eurer Anzeige.</p>
+      <p><strong>5 Vereine bekommen einen MoarLive-Drehknopf zum Ausprobieren.</strong> Ihr bleibt bei MoarLive? Dann bleibt der Drehknopf bei euch. Sonst schickt ihn einfach zurück.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.facebook.com/moarlive" target="_blank" rel="noopener">Schreibt uns eine Nachricht</a>
+        <a class="btn ghost" href="#demo">Demo anfragen</a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- NIKOLAUS-AKTION ENDE -->
 <div class="foto-halle titel">
   <figure><img src="bilder/moarlive-titelbild.jpg" alt="MoarLive – Stocksport live auf jeder Bahn: Bahnanzeige, Turnieranzeige und Drehknopf" width="1640" height="624"></figure>
 </div>
